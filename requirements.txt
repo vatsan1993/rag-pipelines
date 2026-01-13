@@ -1,0 +1,14 @@
+langchain
+langchain-text-splitters
+langchain-community
+langchain-core
+langchain-huggingface
+sentence-transformers
+huggingface-hub
+pypdf
+pymupdf
+python-dotenv
+faiss-cpu
+chromadb
+langchain-groq
+typesense
