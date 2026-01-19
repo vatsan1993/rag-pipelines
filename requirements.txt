@@ -12,3 +12,5 @@ faiss-cpu
 chromadb
 langchain-groq
 typesense
+langchain_openai
+langgraph
